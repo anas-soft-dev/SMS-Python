@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Ali Hassan",
+        "email": "ali@gmail.com",
+        "roll_no": "akt-01",
+        "age": "25",
+        "gender": "M",
+        "created_at": "05-13-2026"
+    },
+    {
+        "name": "Abid",
+        "email": "abid@gmail.com",
+        "roll_no": "akt-02",
+        "age": "23",
+        "gender": "M",
+        "created_at": "05-13-2026"
+    },
+    {
+        "name": "noman",
+        "email": "noman@gmail.com",
+        "roll_no": "akt-03",
+        "age": "24",
+        "gender": "M",
+        "created_at": "05-13-2026"
+    }
+]
